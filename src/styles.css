@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Убираем скругления везде */
+button, input, .sidebar, .main-panel, .warehouse-panel, .truck-item, .request-item, .modal {
+  border-radius: 0 !important;
+}
+
+img.icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}

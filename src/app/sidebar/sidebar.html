@@ -1,0 +1,26 @@
+<aside class="sidebar">
+  <nav class="nav-menu">
+    <a routerLink="/loading" routerLinkActive="active" class="nav-item">
+      <!-- Плейсхолдер иконки с указанным src -->
+      <img src="/icons/Load.png" alt="Погрузка" class="icon">
+      <span>Погрузка</span>
+    </a>
+    <a routerLink="/requests" routerLinkActive="active" class="nav-item">
+      <img src="/icons/Documents.png" alt="Заявки" class="icon">
+      <span>Заявки</span>
+    </a>
+    <a routerLink="/unloading" routerLinkActive="active" class="nav-item">
+      <img src="/icons/Unload.png" alt="Выгрузка" class="icon">
+      <span>Выгрузка</span>
+    </a>
+    <a routerLink="/warehouse" routerLinkActive="active" class="nav-item">
+      <img src="/icons/Warehouse.png" alt="Склад" class="icon">
+      <span>Склад</span>
+    </a>
+  </nav>
+
+  <div class="load-info" *ngIf="warehouse">
+    <img src="/icons/Box.png" alt="Загруженность" class="icon">
+    <span>Загруженность: {{ warehouse.currentLoad }}/{{ warehouse.capacity }}</span>
+  </div>
+</aside>

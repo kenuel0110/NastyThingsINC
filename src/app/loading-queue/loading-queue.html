@@ -1,0 +1,20 @@
+<div class="queue">
+  <h2>Очередь погрузки</h2>
+  <div class="truck-list">
+    <div class="truck-item" *ngFor="let truck of trucks">
+      <div class="truck-info">
+        <span class="truck-id">#{{ truck.id }}</span>
+        <span class="truck-quantity">{{ truck.quantity }} ед.</span>
+      </div>
+      <div class="truck-actions">
+        <button class="btn-accept" (click)="accept(truck)">
+          <img src="https://clck.ru/3SVmHP" alt="" class="icon"> Принять на склад
+        </button>
+        <button class="btn-remove" (click)="remove(truck)">
+          <img src="https://clck.ru/3SVmHP" alt="" class="icon"> Удалить
+        </button>
+      </div>
+    </div>
+    <div class="empty" *ngIf="trucks.length === 0">Нет машин в очереди</div>
+  </div>
+</div>

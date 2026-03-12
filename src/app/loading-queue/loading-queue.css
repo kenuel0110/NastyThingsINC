@@ -1,0 +1,80 @@
+.queue {
+  color: #fff;
+}
+
+h2 {
+  color: #b386c2;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.truck-list {
+  border: 1px solid #b386c2;
+}
+
+.truck-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #b386c2;
+  background-color: #1e1e1e;
+}
+
+.truck-item:last-child {
+  border-bottom: none;
+}
+
+.truck-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.truck-id {
+  color: #b386c2;
+  font-weight: bold;
+}
+
+.truck-quantity {
+  color: #fff;
+}
+
+.truck-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-accept, .btn-remove {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border: 1px solid #b386c2;
+  background: transparent;
+  color: #b386c2;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-accept:hover {
+  background: #b386c2;
+  color: #1e1e1e;
+}
+
+.btn-remove:hover {
+  background: #b386c2;
+  color: #1e1e1e;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: #b386c2;
+  border: 1px solid #b386c2;
+}

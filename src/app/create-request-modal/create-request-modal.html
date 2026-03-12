@@ -1,0 +1,27 @@
+<div class="modal-overlay" (click)="cancel()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <h2>Создание заявки</h2>
+    
+    <div class="form-group">
+      <label>Тип операции</label>
+      <div class="type-buttons">
+        <button class="type-btn" [class.active]="type === 'loading'" (click)="type = 'loading'">
+          <img src="/icons/Load.png" alt="" class="icon"> Погрузка
+        </button>
+        <button class="type-btn" [class.active]="type === 'unloading'" (click)="type = 'unloading'">
+          <img src="/icons/Unload.png" alt="" class="icon"> Разгрузка
+        </button>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Количество (ед.)</label>
+      <input type="number" [(ngModel)]="quantity" min="1" max="1000" step="10">
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn-create" (click)="create()">Создать</button>
+      <button class="btn-cancel" (click)="cancel()">Отмена</button>
+    </div>
+  </div>
+</div>

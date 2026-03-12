@@ -1,0 +1,49 @@
+.sidebar {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nav-menu {
+  padding: 24px 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 32px;
+  color: #fff;
+  text-decoration: none;
+  border-left: 4px solid transparent;
+  transition: background-color 0.1s;
+}
+
+.nav-item:hover {
+  background-color: #2a2a2a;
+}
+
+.nav-item.active {
+  border-left-color: #b386c2;
+  background-color: #2a2a2a;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.load-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 32px;
+  border-top: 1px solid #b386c2;
+  color: #b386c2;
+}
+
+.load-info .icon {
+  filter: none; /* для цветной иконки, если нужно */
+}

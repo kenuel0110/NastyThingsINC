@@ -1,0 +1,17 @@
+.app {
+  display: flex;
+  height: 100vh;
+  background-color: #1e1e1e;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+.main-panel {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+app-sidebar{
+    background-color: #1f1b20;
+}

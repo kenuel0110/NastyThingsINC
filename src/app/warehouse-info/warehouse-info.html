@@ -1,0 +1,44 @@
+<div class="warehouse-panel" *ngIf="warehouse">
+  <div class="info-row">
+    <div class="info-item">
+      <span class="label">Номер</span>
+      <span class="value">{{ warehouse.id }}</span>
+    </div>
+    <div class="info-item">
+      <span class="label">Вместимость</span>
+      <span class="value">{{ warehouse.capacity }}</span>
+    </div>
+    <div class="info-item">
+      <span class="label">Загруженность</span>
+      <span class="value">{{ warehouse.currentLoad }}/{{ warehouse.capacity }}</span>
+    </div>
+    <div class="info-item">
+      <span class="label">Машины</span>
+      <span class="value">{{ warehouse.availableTrucks }}/{{ warehouse.trucks }}</span>
+    </div>
+  </div>
+
+  <div class="load-bar">
+    <div class="load-fill" [style.width.%]="getLoadPercentage()"></div>
+  </div>
+
+  <button class="btn-settings" (click)="toggleEdit()">
+    <img src="/icons/Automatic.png" alt="" class="icon">
+  </button>
+
+  <div class="settings-form" *ngIf="isEditing">
+    <h3>Настройки склада</h3>
+    <div class="form-group">
+      <label>Вместимость</label>
+      <input type="number" [(ngModel)]="tempCapacity">
+    </div>
+    <div class="form-group">
+      <label>Количество машин</label>
+      <input type="number" [(ngModel)]="tempTrucks">
+    </div>
+    <div class="form-actions">
+      <button class="btn-save" (click)="saveSettings()">Сохранить</button>
+      <button class="btn-cancel" (click)="toggleEdit()">Отмена</button>
+    </div>
+  </div>
+</div>

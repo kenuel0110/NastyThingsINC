@@ -1,0 +1,92 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #1e1e1e;
+  border: 1px solid #b386c2;
+  padding: 32px;
+  width: 400px;
+  max-width: 90%;
+}
+
+.modal h2 {
+  color: #b386c2;
+  margin-bottom: 24px;
+  font-weight: normal;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #b386c2;
+  margin-bottom: 8px;
+}
+
+.type-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.type-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #b386c2;
+  color: #fff;
+  cursor: pointer;
+}
+
+.type-btn.active {
+  background: #b386c2;
+  color: #1e1e1e;
+}
+
+.type-btn .icon {
+  width: 20px;
+  height: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  background: #1e1e1e;
+  border: 1px solid #b386c2;
+  color: #fff;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.btn-create, .btn-cancel {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #b386c2;
+  background: transparent;
+  color: #b386c2;
+  cursor: pointer;
+}
+
+.btn-create:hover, .btn-cancel:hover {
+  background: #b386c2;
+  color: #1e1e1e;
+}

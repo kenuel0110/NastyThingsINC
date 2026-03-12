@@ -1,0 +1,69 @@
+.requests {
+  color: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: #b386c2;
+  font-weight: normal;
+  margin: 0;
+}
+
+.btn-create {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid #b386c2;
+  color: #b386c2;
+  cursor: pointer;
+}
+
+.btn-create:hover {
+  background: #b386c2;
+  color: #1e1e1e;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.request-list {
+  border: 1px solid #b386c2;
+}
+
+.request-item {
+  display: grid;
+  grid-template-columns: 100px 80px 80px 100px 1fr;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #b386c2;
+  background-color: #1e1e1e;
+}
+
+.request-item:last-child {
+  border-bottom: none;
+}
+
+.request-id {
+  color: #b386c2;
+}
+
+.request-type, .request-quantity, .request-status, .request-date {
+  color: #fff;
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: #b386c2;
+  border: 1px solid #b386c2;
+}
